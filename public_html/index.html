@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Parcial</title>
+    
+    <link rel="stylesheet" href="https://code.jquery.com/ui/1.11.1/themes/smoothness/jquery-ui.css">
+
+    
+    <script src="https://code.jquery.com/jquery-1.12.4.js"></script>
+    <script src="https://code.jquery.com/ui/1.12.1/jquery-ui.js"></script>
+
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <h1>CRUD Fotos</h1>
+    
+    
+    <table id="photosTable" style="border: 1px solid">
+        <thead>
+            <tr>
+                <th>ID</th>
+                <th>Album</th>
+                <th>Titulo</th>
+                <th>Thumbnail</th>
+                <th></th>
+            </tr>
+        </thead>
+        <tbody id="photosBody">
+           
+        </tbody>
+    </table>
+    
+    <div id="btnContainer">
+        <button id="btnNuevo">Nueva Foto</button>
+    </div>
+
+    
+    <div id="popUp" title="Foto" style="overflow-x: hidden; display:none;">
+        <table>
+            <tr>
+                <td>ID</td>
+                <td><input type="text" id="inputId" disabled></td>
+            </tr>
+            <tr>
+                <td>Album ID</td>
+                <td><input type="number" id="inputAlbumId"></td>
+            </tr>
+            <tr>
+                <td>Titulo</td>
+                <td><input type="text" id="inputTitulo"></td>
+            </tr>
+            <tr>
+                <td>URL</td>
+                <td><input type="url" id="inputUrl"></td>
+            </tr>
+            <tr>
+                <td>Thumbnail URL</td>
+                <td><input type="url" id="inputThumburl"></td>
+            </tr>
+            <tr>
+                <td colspan="2" style="text-align:right;">
+                    <button id="btnGuardar">Guardar</button>
+                </td>
+            </tr>
+        </table>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>
